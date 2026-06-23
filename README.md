@@ -1,0 +1,2 @@
+# odoo-prep-app
+project
